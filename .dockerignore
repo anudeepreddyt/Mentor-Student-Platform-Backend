@@ -1,0 +1,13 @@
+target/
+.idea/
+*.iml
+.vscode/
+node_modules/
+.next/
+.env*
+!.env.example
+!.env.local.example
+public/vs/
+*.log
+*.tsbuildinfo
+__pycache__/
